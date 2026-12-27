@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<!-- saved from url=(0062)file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>APEX Sports Store</title>
+	<link rel="stylesheet" href="./image1_files/index.css">
+
+    
+</head>
+
+<body>
+
+   
+    <nav>
+
+        <h2> APEX SPORTS</h2>
+
+        <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/index.html">Home</a>
+        <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/customer.html">Customer</a>
+        <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/product.html">Products</a>
+        <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/cart.html">Cart</a>
+        <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/orders.html">Orders</a>
+        <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/admin.html">Admin</a>
+
+    </nav>
+
+
+    
+    <section class="hero">
+
+        <div class="hero-box">
+
+            <h1>APEX SPORTS STORE</h1>
+
+            <p>
+                PLAY HARD. TRAIN HARDER.
+            </p>
+
+            <p>
+                Quality sports products for every champion.
+            </p>
+
+            <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/product.html" class="shop-btn">
+                EXPLORE PRODUCTS
+            </a>
+
+        </div>
+
+    </section>
+
+
+   
+    <section class="applications">
+
+        <h2>Our Applications</h2>
+
+        <p>
+            Manage your sports shopping experience easily.
+        </p>
+
+
+        <div class="cards">
+
+            <!-- Customer -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&amp;fit=crop&amp;w=500&amp;q=80">
+
+                <h3>👤 Customer</h3>
+
+                <p>
+                    Register customers and manage customer information.
+                </p>
+
+                <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/customer.html">Open</a>
+
+            </div>
+
+
+            <!-- Product -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&amp;fit=crop&amp;w=500&amp;q=80">
+
+                <h3>🏷️ Products</h3>
+
+                <p>
+                    Manage sports products, prices and categories.
+                </p>
+
+                <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/product.html">Open</a>
+
+            </div>
+
+
+            <!-- Shopping Cart -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&amp;fit=crop&amp;w=500&amp;q=80">
+
+                <h3>🛒 Shopping Cart</h3>
+
+                <p>
+                    Add products to your cart and check your total.
+                </p>
+
+                <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/cart.html">Open</a>
+
+            </div>
+
+
+            <!-- Orders -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&amp;fit=crop&amp;w=500&amp;q=80">
+
+                <h3>📦 Orders</h3>
+
+                <p>
+                    View and manage customer orders.
+                </p>
+
+                <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/orders.html">Open</a>
+
+            </div>
+
+
+            <!-- Inventory -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&amp;fit=crop&amp;w=500&amp;q=80">
+
+                <h3>📊 Inventory</h3>
+
+                <p>
+                    Check product stock and inventory details.
+                </p>
+
+                <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/inventory.html">Open</a>
+
+            </div>
+
+
+            <!-- Admin -->
+            <div class="card">
+
+                <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&amp;fit=crop&amp;w=500&amp;q=80">
+
+                <h3>⚙️ Admin</h3>
+
+                <p>
+                    Manage products, customers, orders and store details.
+                </p>
+
+                <a href="file:///C:/Users/DELL/Desktop/APEX%20SPORTS%20STORE/admin.html">Open</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="features">
+
+        <span>🏆 Quality Products</span>
+
+        <span>🚚 Easy Shopping</span>
+
+        <span>🔒 Secure Orders</span>
+
+        <span>⭐ Trusted Store</span>
+
+    </section>
+
+
+    
+    <footer>
+
+        <p>
+            © 2026 APEX Sports Store | Play • Train • Win
+        </p>
+
+    </footer>
+
+
+
+```
+</body></html>
